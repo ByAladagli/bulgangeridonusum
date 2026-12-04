@@ -1,9 +1,9 @@
 {
-  "updatedAt": "03.12.2026 07:33",
-  "dateIso": "2026-12-03",
+  "updatedAt": "04.12.2026 08:41",
+  "dateIso": "2026-12-04",
   "exchange": {
-    "USD_TRY": 50.9,
-    "EUR_TRY": 55.21
+    "USD_TRY": 50.97,
+    "EUR_TRY": 55.15
   },
   "source": "LME + Piyasa Canlı Endeksi (%20 Net Kantar İskontolu)",
   "categories": [
